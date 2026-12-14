@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -22,12 +22,14 @@ function App() {
 
   // Save theme whenever it changes
   useEffect(() => {
-    localStorage.setItem("theme", darkMode ? "dark" : "light");
+    localStorage.setItem(
+      "theme",
+      darkMode ? "dark" : "light"
+    );
   }, [darkMode]);
 
   return (
-    <BrowserRouter>
-
+    <HashRouter>
       <div className={darkMode ? "dark-theme" : "light-theme"}>
 
         <Navbar
@@ -39,15 +41,17 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
-          <Route path="/certifications" element={<Certifications />} />
+          <Route
+            path="/certifications"
+            element={<Certifications />}
+          />
           <Route path="/contact" element={<Contact />} />
         </Routes>
 
         <Footer />
 
       </div>
-
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
