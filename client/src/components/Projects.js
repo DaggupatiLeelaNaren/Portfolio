@@ -9,11 +9,11 @@ const projects = [
     code: "https://github.com/DaggupatiLeelaNaren/bingo",
   },
   {
-    title: "☕ Coffee Ordering System",
+    title: "ResolveIQ – Intelligent Query Resolution Platform",
     description:
-      "A feature-rich C++ console application simulating a real-world coffee shop checkout with cart management and dynamic pricing.",
-    demo: "#",
-    code: "#",
+      "A full-stack query resolution platform built with React.js, TypeScript, FastAPI, and PostgreSQL for efficient query tracking and management.",
+    demo: "https://daggupatileelanaren.github.io/ResolveIQ/",
+    code: "https://github.com/DaggupatiLeelaNaren/ResolveIQ",
   },
   {
     title: "🔐 Register-Login Page",
@@ -23,23 +23,23 @@ const projects = [
     code: "https://github.com/DaggupatiLeelaNaren/---Register---Login-Page",
   },
   {
-    title: "🎮 Tic-Tac-Toe: Multi-Mode Game",
+    title: "TransitChain – Multimodal Transportation Platform",
     description:
-      "A classic Tic-Tac-Toe game built with HTML, CSS, and JavaScript featuring three exciting game modes.",
-    demo: "#",
-    code: "#",
+      "Developed TransitChain, a multimodal transportation platform that optimizes end-to-end journeys using intelligent route planning, real-time tracking, and time, cost, and transfer-based optimization.",
+    demo: "https://daggupatileelanaren.github.io/transitchain/",
+    code: "https://github.com/DaggupatiLeelaNaren/TransitChain",
   },
   {
-    title: "🎮 The Labyrinth Dream: Maze Game",
+    title: "🌱 PlantCare AI – Deep Learning-Based Plant Disease Detection System",
     description:
-      "A procedural maze generator and game built with C++ and SFML featuring multiple difficulty levels and DFS algorithm.",
-    demo: "#",
-    code: "#",
+      "Developed PlantCare AI, a deep learning-based plant disease detection system using CNN models to identify plant infections from leaf images and provide disease insights for early diagnosis.",
+    demo: "https://daggupatileelanaren.github.io/PlantCareAI/",
+    code: "https://github.com/DaggupatiLeelaNaren/PlantCareAI",
   },
   {
-    title: "🔵 Dot Connect Game",
+    title: "Portfolio Website",
     description:
-      "Modern version of the classic childhood game showcasing a full-stack, real-time multiplayer experience.",
+      "Designed and developed a responsive personal portfolio showcasing my technical skills, projects, certifications, and professional achievements using modern web technologies.",
     demo: "#",
     code: "#",
   },
